@@ -14,6 +14,7 @@
 
 - `CONTRIBUTING.md`: 共通のコントリビューション手順
 - `SECURITY.md`: 脆弱性の非公開報告手順
+- `GOVERNANCE.md`: 言語、Issue、PR、セキュリティ、ブランチ保護の共通基準
 - `.github/pull_request_template.md`: Pull Requestテンプレート
 - `.github/ISSUE_TEMPLATE/`: バグ・機能提案・作業Issueフォーム
 
