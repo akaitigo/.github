@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: セキュリティ上の問題
+    url: https://github.com/akaitigo/.github/blob/main/SECURITY.md
+    about: 脆弱性や秘密情報は公開Issueではなく、セキュリティポリシーに従って報告してください。
